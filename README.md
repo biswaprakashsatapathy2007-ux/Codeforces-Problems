@@ -1,8 +1,8 @@
-# Codeforces-Problems
 # Codeforces Problems
 
-A collection of Codeforces problem solutions,
-organized by difficulty and problem-solving techniques.
+A collection of Codeforces problem solutions, organized by
+difficulty, focusing on algorithms, data structures,
+and problem-solving techniques.
 
 ## Languages
 
@@ -12,11 +12,12 @@ organized by difficulty and problem-solving techniques.
 
 | Difficulty | Problems Solved |
 |------------|-----------------|
-| 800        | 1               |
-| Total      | 1               |
+| 800        | 2               |
+| **Total**  | **2**           |
 
 ## Problem List
 
 | ID | Problem | Rating | Topic | Solution |
 |----|---------|--------|-------|----------|
-| 4A | Watermelon | 800 | Mathematics | [C++](800/4A-Watermelon.cpp) |A collection of Codeforces problem solutions, organized by difficulty, focusing on algorithms, data structures, and problem-solving techniques.
+| 4A | [Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | Mathematics, Brute Force | [C++](800/4A-Watermelon.cpp) |
+| 282A | [Bit++](https://codeforces.com/problemset/problem/282/A) | 800 | Implementation | [C++](800/282A-Bit++.cpp) |
